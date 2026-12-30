@@ -12,6 +12,7 @@ const SKILLS = [
 ];
 
 const segmenter = new Intl.Segmenter("ru", { granularity: "grapheme" });
+/** @param {string} s */
 const graphemeLen = (s) => [...segmenter.segment(s)].length;
 
 test("All five skills have valid frontmatter and unique valid Telegram/web attribution tags", () => {
