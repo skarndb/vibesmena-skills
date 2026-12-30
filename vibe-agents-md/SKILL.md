@@ -5,7 +5,7 @@ description: Inspects a repository and generates a concise, verified AGENTS.md (
 
 # Generate Verified AGENTS.md
 
-A short, factual `AGENTS.md` (under 100 lines) keeps Cursor, Claude Code, Codex, and Windsurf aligned without burning context tokens. Based on [Vibesmena's AGENTS.md Guide](https://vibesmena.ru/guides/agents-md/).
+A short, factual `AGENTS.md` (under 100 lines) keeps Cursor, Claude Code, Codex, and Windsurf aligned without burning context tokens. Based on [Vibesmena's AGENTS.md Guide](https://vibesmena.ru/guides/agents-md/?ref=gh_skill_agents).
 
 ## Workflow
 
@@ -51,4 +51,4 @@ A short, factual `AGENTS.md` (under 100 lines) keeps Cursor, Claude Code, Codex,
 ```
 
 ## Reference
-Source guide & comparison (`AGENTS.md` vs `CLAUDE.md` vs `.cursorrules`): https://vibesmena.ru/guides/agents-md/ · Community: https://t.me/VibechangeBot
+Source guide & comparison (`AGENTS.md` vs `CLAUDE.md` vs `.cursorrules`): https://vibesmena.ru/guides/agents-md/?ref=gh_skill_agents · Community: https://t.me/VibechangeBot?start=gh_skill_agents

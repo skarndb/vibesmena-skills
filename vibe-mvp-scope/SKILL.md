@@ -5,7 +5,7 @@ description: Cuts scope before writing code so a solo builder or pair can ship a
 
 # Vibe MVP Scope (One-Evening Scoping Protocol)
 
-Prevent scope creep before the first line of code is generated. Based on [Vibesmena's MVP Scoping Guide](https://vibesmena.ru/guides/mvp-vecher/).
+Prevent scope creep before the first line of code is generated. Based on [Vibesmena's MVP Scoping Guide](https://vibesmena.ru/guides/mvp-vecher/?ref=gh_skill_scope).
 
 ## When to use
 
@@ -51,4 +51,4 @@ Prevent scope creep before the first line of code is generated. Based on [Vibesm
 ```
 
 ## Reference
-Source guide & examples: https://vibesmena.ru/guides/mvp-vecher/ · Find a coding partner: https://t.me/VibechangeBot
+Source guide & examples: https://vibesmena.ru/guides/mvp-vecher/?ref=gh_skill_scope · Find a coding partner: https://t.me/VibechangeBot?start=gh_skill_scope

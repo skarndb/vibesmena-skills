@@ -20,9 +20,25 @@ Looking for a Russian-speaking partner? [Find one in Telegram](https://t.me/Vibe
 
 ## Installation
 
-### Claude Code / Codex / Antigravity / Cursor
+### Choose a skill with the Skills CLI
 
-Copy any skill directory into your project's `.agents/skills/` or `.claude/skills/` folder:
+From the project directory, preview all four skills without installing them.
+
+```bash
+npx skills add skarndb/vibesmena-skills --list
+```
+
+For example, to hand off a branch to a partner, select the handoff skill and follow the prompts for your editor.
+
+```bash
+npx skills add skarndb/vibesmena-skills --skill vibe-pair-handoff
+```
+
+The [Skills CLI](https://skills.sh/docs/cli) sends anonymous telemetry by default. Set `DISABLE_TELEMETRY=1` to opt out. You can also copy the files manually.
+
+### Manual installation
+
+Copy any skill directory into your project's `.agents/skills/` or `.claude/skills/` folder. This example copies all four skills for Claude Code.
 
 ```bash
 git clone --depth 1 https://github.com/skarndb/vibesmena-skills.git /tmp/vibesmena-skills

@@ -5,7 +5,7 @@ description: Halts destructive "rage vibe-coding" fix loops after 2 failed repai
 
 # Stop Rage Vibe-Coding (Diagnostic Circuit Breaker)
 
-Repeated blind fix attempts in a noisy chat reinforce wrong hypotheses and cause collateral regressions. Based on [Vibesmena's Rage Vibe-Coding Guide](https://vibesmena.ru/guides/rage/).
+Repeated blind fix attempts in a noisy chat reinforce wrong hypotheses and cause collateral regressions. Based on [Vibesmena's Rage Vibe-Coding Guide](https://vibesmena.ru/guides/rage/?ref=gh_skill_rage).
 
 ## Trigger Rule (Hard Stop)
 
@@ -44,4 +44,4 @@ If **2 consecutive code edits** did not fix the bug or produce a new verified fa
 ```
 
 ## Reference
-Source guide & examples: https://vibesmena.ru/guides/rage/ · Find a coding partner: https://t.me/VibechangeBot
+Source guide & examples: https://vibesmena.ru/guides/rage/?ref=gh_skill_rage · Find a coding partner: https://t.me/VibechangeBot?start=gh_skill_rage
