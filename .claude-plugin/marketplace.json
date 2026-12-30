@@ -12,6 +12,7 @@
     {
       "name": "vibesmena-skills",
       "description": "Five workflow skills for solo and pair vibe coding: one-evening MVP scoping, halting rage fix loops, AGENTS.md rules, context handoff, and 60-minute team kickoff.",
+      "version": "1.1.0",
       "source": "./",
       "strict": false,
       "skills": [

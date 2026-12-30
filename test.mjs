@@ -12,6 +12,7 @@ const SKILLS = [
 ];
 
 const segmenter = new Intl.Segmenter("ru", { granularity: "grapheme" });
+/** @param {string} s */
 const graphemeLen = (s) => [...segmenter.segment(s)].length;
 
 test("All five skills have valid frontmatter and unique valid Telegram/web attribution tags", () => {
@@ -40,6 +41,10 @@ test("vibe-team-kickoff example intros fit @VibechangeBot 240-character bio limi
     const len = graphemeLen(q);
     assert.ok(len >= 60 && len <= 240, `Intro out of range (${len}): ${q}`);
   }
+  assert.ok(quotes.some((text) => text.includes("Учу Python")), "Missing study buddy intro");
+  for (const slug of ["naparnik-dlya-obucheniya", "komanda-na-hakaton"]) {
+    assert.ok(raw.includes(`https://vibesmena.ru/guides/${slug}/?ref=gh_skill_kickoff`));
+  }
   assert.ok(raw.includes("@vibesmena"), "Must disclose @vibesmena channel subscription");
 });
 
@@ -47,6 +52,8 @@ test("Claude Code marketplace manifest and README list all five existing skills"
   const manifest = JSON.parse(readFileSync(".claude-plugin/marketplace.json", "utf8"));
   assert.equal(manifest.name, "vibesmena-skills");
   assert.equal(manifest.plugins.length, 1);
+  assert.match(manifest.metadata.version, /^\d+\.\d+\.\d+$/);
+  assert.equal(manifest.plugins[0].version, manifest.metadata.version);
   const declared = manifest.plugins[0].skills;
   assert.deepEqual(
     declared,
