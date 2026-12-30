@@ -1,0 +1,26 @@
+{
+  "name": "vibesmena-skills",
+  "owner": {
+    "name": "Vibesmena",
+    "url": "https://vibesmena.ru/en/"
+  },
+  "metadata": {
+    "description": "Five MIT-licensed Agent Skills for MVP scoping, stopping AI fix loops, AGENTS.md setup, pair handoff, and team kickoff.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "vibesmena-skills",
+      "description": "Five workflow skills for solo and pair vibe coding: one-evening MVP scoping, halting rage fix loops, AGENTS.md rules, context handoff, and 60-minute team kickoff.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./vibe-mvp-scope",
+        "./vibe-stop-rage",
+        "./vibe-agents-md",
+        "./vibe-pair-handoff",
+        "./vibe-team-kickoff"
+      ]
+    }
+  ]
+}
