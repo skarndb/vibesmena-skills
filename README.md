@@ -3,9 +3,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/Guides-vibesmena.ru-5420bf)](https://vibesmena.ru/en/?ref=gh_skills)
 
-Four **Agent Skills (`SKILL.md`)** for **Claude Code, Cursor, OpenAI Codex, Windsurf, and Antigravity**. They draw on [Vibesmena's 38 guides in Russian](https://vibesmena.ru/guides/?ref=gh_skills).
+Five **Agent Skills (`SKILL.md`)** for **Claude Code, Cursor, OpenAI Codex, Windsurf, and Antigravity**. They draw on [Vibesmena's 38 guides in Russian](https://vibesmena.ru/guides/?ref=gh_skills).
 
-Working in a pair? Use `vibe-mvp-scope` to choose one demo, then `vibe-pair-handoff` to tell your partner which branch to open and which check to run.
+Working in a pair or small team? Use `vibe-team-kickoff` to write a 240-character intro and split the first hour, `vibe-mvp-scope` to choose one demo, and `vibe-pair-handoff` to tell your partner which branch to open and which check to run.
 
 Looking for a Russian-speaking partner? [Find one in Telegram](https://t.me/VibechangeBot?start=gh_skills) or [see how to describe your part of the project](https://vibesmena.ru/guides/anketa-vajbkodera-primery/?ref=gh_skills#code). Matching is free. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and meet other builders.
 
@@ -17,12 +17,20 @@ Looking for a Russian-speaking partner? [Find one in Telegram](https://t.me/Vibe
 | [`vibe-stop-rage`](vibe-stop-rage/SKILL.md) | Halts destructive "rage vibe-coding" fix loops after 2 failed attempts and switches the agent into minimal diagnostic reproduction mode. | [Stopping Rage Vibe-Coding](https://vibesmena.ru/guides/rage/?ref=gh_skills) |
 | [`vibe-agents-md`](vibe-agents-md/SKILL.md) | Generates a concise, repo-verified `AGENTS.md` (and companion `CLAUDE.md`) with exact commands, file boundaries, and safety rules. | [AGENTS.md Guide](https://vibesmena.ru/guides/agents-md/?ref=gh_skills) |
 | [`vibe-pair-handoff`](vibe-pair-handoff/SKILL.md) | Creates a crisp context handoff note when starting a fresh AI chat or handing a branch over to a coding partner. | [Clean Context Handoff](https://vibesmena.ru/guides/novyj-chat/?ref=gh_skills) |
+| [`vibe-team-kickoff`](vibe-team-kickoff/SKILL.md) | Turns an idea (or "no idea yet") into a 240-char partner/hackathon intro and a 60-minute split plan with non-overlapping files. | [Team Search & First Hour](https://vibesmena.ru/guides/naparnik/?ref=gh_skills) |
 
 ## Installation
 
+### Claude Code Plugin Marketplace
+
+```text
+/plugin marketplace add skarndb/vibesmena-skills
+/plugin install vibesmena-skills@vibesmena-skills
+```
+
 ### Choose a skill with the Skills CLI
 
-From the project directory, preview all four skills without installing them.
+From the project directory, preview all five skills without installing them.
 
 ```bash
 npx skills add skarndb/vibesmena-skills --list
@@ -38,7 +46,7 @@ The [Skills CLI](https://skills.sh/docs/cli) sends anonymous telemetry by defaul
 
 ### Manual installation
 
-Copy any skill directory into your project's `.agents/skills/` or `.claude/skills/` folder. This example copies all four skills for Claude Code.
+Copy any skill directory into your project's `.agents/skills/` or `.claude/skills/` folder. This example copies all five skills for Claude Code.
 
 ```bash
 git clone --depth 1 https://github.com/skarndb/vibesmena-skills.git /tmp/vibesmena-skills
