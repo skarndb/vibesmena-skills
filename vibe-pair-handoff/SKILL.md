@@ -5,7 +5,7 @@ description: Produces a compact, verifiable context handoff note when starting a
 
 # Pair & Fresh-Chat Context Handoff
 
-Transfer working state without carrying dead-end chat noise or forcing a teammate to guess how to run the branch. Based on [Vibesmena's Fresh-Chat Handoff Guide](https://vibesmena.ru/guides/novyj-chat/) and [Prototype Handoff Guide](https://vibesmena.ru/guides/peredacha-prototipa/).
+Transfer working state without carrying dead-end chat noise or forcing a teammate to guess how to run the branch. Based on [Vibesmena's Fresh-Chat Handoff Guide](https://vibesmena.ru/guides/novyj-chat/?ref=gh_skill_handoff) and [Prototype Handoff Guide](https://vibesmena.ru/guides/peredacha-prototipa/?ref=gh_skill_handoff).
 
 ## Workflow
 
@@ -34,4 +34,4 @@ Transfer working state without carrying dead-end chat noise or forcing a teammat
 ```
 
 ## Reference
-Source guides: https://vibesmena.ru/guides/novyj-chat/ · https://vibesmena.ru/guides/peredacha-prototipa/ · Find a coding partner: https://t.me/VibechangeBot
+Source guides: https://vibesmena.ru/guides/novyj-chat/?ref=gh_skill_handoff · https://vibesmena.ru/guides/peredacha-prototipa/?ref=gh_skill_handoff · Find a coding partner: https://t.me/VibechangeBot?start=gh_skill_handoff
